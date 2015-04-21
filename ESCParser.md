@@ -10,4 +10,5 @@ ESCParser может выдавать результат в двух форма�
   ESCParser -svg printer.log > DOC.svg
 ```
 Результат прогона тестового примера через ESCParser:
-![http://ukncbtl.googlecode.com/svn/trunk/docs/screenshot/ESCParser-test3.png](http://ukncbtl.googlecode.com/svn/trunk/docs/screenshot/ESCParser-test3.png)
+
+![](https://github.com/nzeemin/ukncbtl-utils/blob/master/ESCParser/ESCParser.png)
