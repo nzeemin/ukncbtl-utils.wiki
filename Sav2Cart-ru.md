@@ -4,6 +4,8 @@ Sav2Cart -- утилита командной строки для преобра
 
 Если .SAV-файл оказывается слишком большой для картриджа, то утилита пытается сжать этот файл с помощью алгоритма RLE.
 
+(Добавлено 2018-11-10) Если не удаётся достаточно сжать файл с помощью RLE, то утилиты пытается сжать файл с помощью алгоритма LZSS.
+
 Формат командной строки:
 ```
 Sav2Cart <inputfile.SAV> <outputfile.BIN>
@@ -11,13 +13,20 @@ Sav2Cart <inputfile.SAV> <outputfile.BIN>
 
 Пример использования:
 ```
-> Sav2Cart.exe MAIN.SAV MAIN.BIN
-Input file: MAIN.SAV
-Input file size 16384. bytes.                                                                                                                                                         A
+> Sav2Cart.exe HWYENC.SAV HWYENC.BIN
+Input file: HWYENC.SAV
+Input file size 47616. bytes
 SAV Start       001000  0200    512
-SAV Stack       040000  4000  16384
-SAV Top         037776  3ffe  16382
-SAV Image Size  037000  3e00  15872
-Output file: MAIN.BIN
+SAV Stack       134674  b9bc  47548
+SAV Top         134672  b9ba  47546
+SAV image size  133674  b7bc  47036
+Input file is too big for cartridge: 47616. bytes, max 24576. bytes
+RLE input size 47036. bytes
+RLE output size 33070. bytes (70.31 %)
+RLE encoded size too big: 33070. bytes, max 24064. bytes
+LZSS input size 47036. bytes
+LZSS output size 23507. bytes (49.98 %)
+LZSS decode check done, decoded size 47036. bytes
+Output file: HWYENC.BIN
 Done.
 ```
