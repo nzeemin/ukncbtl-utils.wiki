@@ -5,10 +5,17 @@ Sav2Cart -- утилита командной строки для преобра
 Если .SAV-файл оказывается слишком большой для картриджа, то утилита пытается сжать этот файл с помощью алгоритма RLE.
 
 (Добавлено 2018-11-10) Если не удаётся достаточно сжать файл с помощью RLE, то утилиты пытается сжать файл с помощью алгоритма LZSS.
+(Добавлено 2019-10-15) Если после сжатия LZSS тоже не влезает, то применяется сжатие LZ4.
 
 Формат командной строки:
 ```
-Sav2Cart <inputfile.SAV> <outputfile.BIN>
+Sav2Cart [options] <inputfile.SAV> <outputfile.BIN>
+Options:
+    -none - try to fit non-compressed
+    -rle  - try RLE compression
+    -lzss - try LZSS compression
+    -lz4  - try LZ4 compression
+    (no compression options) - try all on-by-one until fit
 ```
 
 Пример использования:
