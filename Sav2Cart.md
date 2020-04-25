@@ -10,10 +10,13 @@ Command line usage:
 ```
 Sav2Cart [options] <inputfile.SAV> <outputfile.BIN>
 Options:
-    -none - try to fit non-compressed
-    -rle  - try RLE compression
-    -lzss - try LZSS compression
-    -lz4  - try LZ4 compression
+    /none  - try to fit non-compressed
+    /rle   - try RLE compression
+    /lzss  - try LZSS compression
+    /lz4   - try LZ4 compression
+    /lzsa1 - try LZSA1 compression
+    /lzsa2 - try LZSA2 compression
+
     (no compression options) - try all on-by-one until fit
 ```
 For example:
