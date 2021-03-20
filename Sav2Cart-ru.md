@@ -7,14 +7,16 @@ Sav2Cart -- утилита командной строки для преобра
 (Добавлено 2018-11-10) Если не удаётся достаточно сжать файл с помощью RLE, то утилиты пытается сжать файл с помощью алгоритма LZSS.
 (Добавлено 2019-10-15) Если после сжатия LZSS тоже не влезает, то применяется сжатие LZ4.
 
-Формат командной строки:
+Формат командной строки (под Windows опции начинаются со знака '/', под Linux/MacOS со знака '-'):
 ```
 Sav2Cart [options] <inputfile.SAV> <outputfile.BIN>
 Options:
-    -none - try to fit non-compressed
-    -rle  - try RLE compression
-    -lzss - try LZSS compression
-    -lz4  - try LZ4 compression
+    /none - try to fit non-compressed
+    /rle  - try RLE compression
+    /lzss - try LZSS compression
+    /lz4  - try LZ4 compression
+    /lzsa1 - try LZSA1 compression                                                                                                                                                                          
+    /lzsa2 - try LZSA2 compression    
     (no compression options) - try all on-by-one until fit
 ```
 
