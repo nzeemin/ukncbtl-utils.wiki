@@ -17,7 +17,7 @@ Usage examples:
 ```
 Test sample with ESCParser produces the following result (converted to PNG):
 
-![](https://github.com/nzeemin/ukncbtl-utils/blob/master/ESCParser/ESCParser.png)
+![](https://github.com/nzeemin/escparser/blob/master/ESCParser.png)
 
 ##### See Also
 
